@@ -1,0 +1,131 @@
+.backforcontact pre{
+    font-size: 4.65vw;
+    font-family: Inter;
+    font-weight: 300;
+    
+    color: #000000;
+    margin-left: 5vw;
+    margin-top: 0vw;
+}
+#cont{
+    color:#FEAB4A ;
+}
+.color1{
+    color: #FEAB4A;
+}
+.fortwoarea{
+    display: inline-flex;
+    
+    
+}
+.twoimage img{
+    width: 46.94vw;
+    height: 70.55vw;
+    max-width:100% ;
+    max-height:100% ;
+    margin-left:2vw ;
+    object-fit: cover;
+    overflow: hidden;
+    padding-left: 3.33vw;
+}
+.twocontainer{
+    width: 40.83vw;
+    height: 64.44vw;
+    background-color: #FEAB4A;
+    margin-left: 3.33vw;
+}
+.combine{
+    margin-top: 2vw;
+    margin-bottom:2vw;
+    display: flex;
+    flex-direction: column;
+    margin-left: 4vw;
+}
+.title{
+    font-size:4.167vw;
+    font-family: Inter;
+    font-weight: 700;
+   
+}
+.discription pre{
+    font-size: 3.33vw;
+    font-family: Inter;
+    font-weight: 300;
+    
+    margin-top: 0.4vw;
+    margin-left: 0%;
+    
+}
+
+
+
+
+@media screen and (max-width:440px) {
+    
+    .backforcontact pre{
+    font-size: 5.55vw;
+    font-family: Inter;
+    font-weight: 300;
+   
+    color: #000000;
+    margin-left: 5vw;
+    top: 4vw !important ;
+    position:  relative;
+}
+.for1 a{
+    text-decoration: none;
+  }
+
+.color1{
+    color: #FEAB4A;
+}
+.fortwoarea{
+    display: inline-flex;
+}
+.twoimage img{
+    width: 46.94vw;
+    height: 110vw;
+    max-width:100% ;
+    max-height:100% ;
+    margin-left:2vw ;
+    object-fit: cover;
+    overflow: hidden;
+    padding-left: 3.33vw;
+}
+.twocontainer{
+    width: 40.83vw;
+    height: 100vw;
+    background-color: #FEAB4A;
+    margin-left: 3.33vw;
+}
+.combine{
+    margin-top: 2vw;
+    margin-bottom:2vw;
+    display: flex;
+    flex-direction: column;
+    margin-left: 4vw;
+}
+.title{
+    font-size:4.167vw;
+    font-family: Inter;
+    font-weight: 700;
+   
+}
+.discription pre{
+    font-size: 3.33vw;
+    font-family: Inter;
+    font-weight: 300;
+    
+    margin-top: 0.4vw;
+    margin-left: 0%;
+    
+}
+#san{
+  margin-left: -78vw !important;
+}
+
+
+}
+
+
+    
